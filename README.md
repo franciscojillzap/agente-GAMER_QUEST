@@ -102,7 +102,7 @@ Esses arquivos ficam dentro de `data/gamer_quest.db`, em um espaço separado por
 Baixe o repositório ou clone com:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/gamer_quest-agent.git
+git clone https://github.com/franciscojillzap/agente-GAMER_QUEST.git
 cd gamer_quest-agent
 ```
 
@@ -217,4 +217,4 @@ gamer_quest-agent/
 
 ## Autores
 
-Desenvolvido por **Francisco José** e **Lucas Ernande** para a disciplina **Tópicos Especiais em Programação - IA** — IFPI.
+Desenvolvido por **Francisco José** e **Lucas Ernandes** para a disciplina **Tópicos Especiais em Programação - IA** — IFPI.
