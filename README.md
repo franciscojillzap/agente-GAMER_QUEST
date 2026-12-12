@@ -215,6 +215,6 @@ gamer_quest-agent/
 - Lembretes para retomar jogos parados.
 - Suporte a múltiplos usuários com autenticação.
 
-## Autor
+## Autores
 
-Desenvolvido por **Francisco José** para a disciplina **Tópicos Especiais em Programação - IA** — IFPI.
+Desenvolvido por **Francisco José** e **Lucas Ernande** para a disciplina **Tópicos Especiais em Programação - IA** — IFPI.
