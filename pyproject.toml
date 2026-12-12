@@ -1,9 +1,10 @@
 [project]
-name = "agno-agent"
+name = "gamer-quest-agent"
 version = "0.1.0"
+description = "Agente GamerQuest para organizar backlog, progresso e recomendações de jogos."
 requires-python = ">=3.14"
 dependencies = [
-    "agno[os,sqlite]>=3.1.0",
-    "openai>=3.22.1",
-    "python-dotenv>=1.2.4",
+    "agno[os]>=3.1.12,<4",
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
 ]

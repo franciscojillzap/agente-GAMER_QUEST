@@ -1,5 +1,25 @@
+# Variáveis de ambiente e chaves de API (nunca versionar)
 .env
+.env.*
+!.env.example
+
+# Banco de dados local e arquivos persistentes do agente
+data/
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Ambientes virtuais e cache do Python
 .venv/
+venv/
 __pycache__/
 *.py[cod]
-data/
+.pytest_cache/
+.ruff_cache/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
